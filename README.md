@@ -7,11 +7,11 @@ Curated open reference maintained by **CryptoCzechia** ([cryptoczechia.com](http
 ## Official Tools & Research
 - [CC-RES-2026-01 v2.0 Empirical MiCA & TCO Study (EN)](https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/)
 - [Empirická studie efektivity českého kryptotrhu po MiCA (CS)](https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/)
-- [Czech MiCA CASP License Register (202 entities)](https://cryptoczechia.com/cs/licencovane-kryptosluzby/)
+- [MiCA providers authorised to serve Czechia (CS)](https://cryptoczechia.com/cs/licencovane-kryptosluzby/)
 - [Czech Crypto Tax Calculator 2026 (CZK 100k / 3y / 40M Cap)](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/)
 
 ## December 2026 Flagship Consumer & Regulatory Guides (RU / CS / EN)
-- [Partners Banka: 1st Retail Bank in Czech MiCA Register & 40M CZK Tax Rule](https://cryptoczechia.com/ru/stati/partners-banka-pervyj-roznichnyj-bank-chehii-v-reestre-mica-cnb/)
-- [Polymtrade Scam App Alert in Czechia](https://cryptoczechia.com/ru/stati/polymtrade-moshennicheskoe-prilozhenie-chehiya-2026/)
-- [MV ČR & Finanční správa Cyberattack Checklist](https://cryptoczechia.com/ru/stati/kiberataka-mvd-i-nalogovoj-chehii-chto-proverit-2026/)
-- [Prague PID Public Transport Pass: 130 Kč vs 550 Kč Guide](https://cryptoczechia.com/ru/stati/proezdnoj-pid-v-prage-za-130-korun-22-sposoba-ekonomit/)
+- [Partners Banka: 1st Retail Bank in Czech MiCA Register & 40M CZK Tax Rule](https://cryptoczechia.com/ru/stati/partners-banka-cheshskie-banki-kripta-mica-etp-2026/)
+- [Polymtrade Scam App Alert in Czechia](https://cryptoczechia.com/ru/stati/polnyj-spravochnik-po-kriptovalyute-bankam-i-nalogam-v-chehii-2026-2027/#cast-5)
+- [MV ČR & Finanční správa Cyberattack Checklist](https://cryptoczechia.com/ru/stati/kiberataka-na-mvd-i-nalogovuyu-chekhii-uroki-cifrovoy-bezopasnosti/)
+- [Prague PID Public Transport Pass: 130 Kč vs 550 Kč Guide](https://cryptoczechia.com/ru/stati/layfhaki-dlya-studentov-v-prage-kak-ekonomit-2026/#cast-1)
